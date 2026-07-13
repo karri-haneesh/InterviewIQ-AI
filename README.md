@@ -121,7 +121,7 @@ PrepEdge AI is part of **GirlScript Summer of Code (GSSoC) 2025**. Contributions
 
 ## Author
 
-**Abhinav Mishra** — [karri-haneesh](https://github.com/karri-haneesh/InterviewIQ-AI)
+**KARRI HANEESH** — [karri-haneesh](https://github.com/karri-haneesh/InterviewIQ-AI)
 
 ---
 
